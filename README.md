@@ -5,7 +5,7 @@ Welcome to my GitHub! I'm a Cloud Operations professional passionate about Azure
 ##   About Me
 
 - ☁️ **Cloud Operations Specialist** - Azure cloud infrastructure and administration
-- 🔧 I'm passionate in **Azure Administrator**, **Technical Support**, and **System Administration**
+- 🔧 I'm passionate in **Azure Administrator**, **IT Support**, and **System Administration**
 - 📚 Currently expanding my cloud architecture knowledge and Azure ecosystem
 - 💬 let's talk about Azure, cloud infrastructure, system troubleshooting, or cloud operations best practices
 - 📧 Connect with me at **[LinkedIn](https://www.linkedin.com/in/osama-eljichi/)**
