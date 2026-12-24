@@ -17,6 +17,7 @@ Welcome to my GitHub! I'm a Cloud Operations professional passionate about Azure
 - **Azure Virtual Desktop Specialty (AZ-140)** ✅
 - **Windows Server Administrator Associate (AZ-802)** ✅
 - **Copilot and Agent Administration Fundamentals (AB-900)** ✅
+- **Microsoft Azure AI Fundamentals (AI-901)** ✅
 
 ## 💻 Technical Skills
 
