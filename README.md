@@ -18,6 +18,7 @@ Welcome to my GitHub! I'm a Cloud Operations professional passionate about Azure
 - **Windows Server Administrator Associate (AZ-802)** ✅
 - **Copilot and Agent Administration Fundamentals (AB-900)** ✅
 - **Microsoft Azure AI Fundamentals (AI-901)** ✅
+- **Security, Compliance, and Identity Fundamentals (SC-900)** ✅
 
 ## 💻 Technical Skills
 
